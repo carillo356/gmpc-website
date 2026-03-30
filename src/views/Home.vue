@@ -3,16 +3,9 @@
 
 <template>
   <div>
-    <nav>
-      <h2>Gospel Mission Presbyterian Church</h2>
-      <div>
-        <a href="#">Mission and Vision</a>
-      </div>
-    </nav>
-
     <section class="hero">
       <h1>Welcome to Our Church</h1>
-      <p>“Come to me, all who labor and are heavy laden...”</p>
+      <p>“Test Description”</p>
     </section>
   </div>
 </template>
